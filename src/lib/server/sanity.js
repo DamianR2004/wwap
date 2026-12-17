@@ -28,3 +28,19 @@ export const afdelingen = {
 
 // Verwijdert onzichtbare tekens (bijv. U+FFFC uit plakken) en spaties aan de randen
 export const schoon = (tekst) => (tekst ?? '').replace(/[￼​]/g, '').trim();
+
+// Teamfoto's: vierkant uitgesneden rond de hotspot uit de studio, in webp en jpg.
+// Gebruikt door de teampagina en het portret van Remco op Over ons.
+const breedtes = [320, 480, 640, 960];
+
+const foto = (image, breedte, formaat) =>
+  urlFor(image).width(breedte).height(breedte).fit('crop').format(formaat).quality(80).url();
+
+const srcset = (image, formaat) =>
+  breedtes.map((b) => `${foto(image, b, formaat)} ${b}w`).join(', ');
+
+export const fotoSets = (image) => ({
+  webp: srcset(image, 'webp'),
+  jpg: srcset(image, 'jpg'),
+  src: foto(image, 480, 'jpg')
+});

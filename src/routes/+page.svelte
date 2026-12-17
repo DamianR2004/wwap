@@ -1,44 +1,46 @@
 <script>
   import Foto from '$lib/components/atoms/Foto.svelte';
+  import Meta from '$lib/components/atoms/Meta.svelte';
 </script>
+
+<Meta
+  titel="Wonen en Werken aan Perspectief"
+  beschrijving="WWAP begeleidt jongvolwassenen vanaf 18 jaar naar zelfstandigheid, met een veilige thuisbasis, persoonlijke begeleiding en oog voor jouw doelen."
+/>
 
 <main id="inhoud">
 <section>
-  <h1>Samen bouwen, stap voor stap.</h1>
+  <h1>Wonen en Werken aan Perspectief</h1>
 
-  <p>
-    Soms loopt het leven anders dan je had gehoopt en kom je er alleen niet goed
-    uit. Dan helpt het als iemand je serieus neemt, eerlijk met je meedenkt en
-    betrokken blijft wanneer het moeilijk wordt. Vanuit dat vertrouwen werken we
-    samen aan wat jij nodig hebt om verder te komen.
-  </p>
+  <div>
+    <p>
+      Iedere jongvolwassene verdient een plek waar hij of zij zich veilig voelt,
+      zichzelf kan ontwikkelen en kan werken aan een toekomst. Soms gaat dat
+      vanzelf, soms is daar ondersteuning en begeleiding bij nodig.
+    </p>
+
+    <p>
+      Bij WWAP bouwen we samen aan jouw toekomst: met een veilige thuisbasis,
+      persoonlijke begeleiding en oog voor jouw mogelijkheden, wensen en doelen.
+      We bieden begeleiding op maat en denken mee over wat nodig is om stappen
+      vooruit te zetten.
+    </p>
+
+    <p>
+      Of het nu gaat om wonen, werk, school of therapie: we kijken naar het
+      totaalplaatje. We werken graag samen met andere professionals om de juiste
+      ondersteuning te bieden. Dankzij de korte lijnen binnen onze organisatie
+      kunnen we snel schakelen en maatwerk bieden.
+    </p>
+
+    <p>
+      We blijven naast je staan, ook wanneer het even tegenzit. Want ontwikkelen
+      gaat met vallen en opstaan. Of je nu grote of kleine stappen zet, we doen
+      het samen, op jouw tempo en op een manier die voor jou haalbaar is.
+    </p>
+  </div>
 
   <Foto naam="bospad-zonlicht" voorrang />
-</section>
-
-<section>
-  <h2>Over ons</h2>
-
-  <Foto naam="samen-in-het-veld" />
-  <section>
-    <h3>Wonen en Werken aan Perspectief</h3>
-
-    <p>
-      Het kan zijn dat je al verschillende begeleiders hebt gehad en dat
-      vertrouwen niet vanzelfsprekend meer is. Bij WWAP begrijpen we dat
-      vertrouwen tijd nodig heeft. Je hoeft bij ons niet direct je hele verhaal
-      te vertellen of opnieuw bij nul te beginnen.
-    </p>
-
-    <p>
-      We nemen eerst de tijd om je te leren kennen. Wie ben je, wat speelt er en
-      wat gaat er al wél goed? Daarna kijken we samen wat jij wilt veranderen en
-      welke ondersteuning daarbij past. We maken duidelijke afspraken en werken
-      in stappen die voor jou haalbaar zijn.
-    </p>
-
-    <a href="/over-ons">Lees ons volledige verhaal</a>
-  </section>
 </section>
 
 <section>
@@ -47,9 +49,9 @@
     <Foto naam="kamer-met-fauteuil" sizes="(min-width: 64rem) 26rem, 90vw" />
     <h3>Beschermd wonen</h3>
     <p>
-      Een veilige woonplek met dag en nacht begeleiding dichtbij. Je woont samen
-      met andere jongeren en krijgt ondersteuning bij structuur en dagritme. Zo
-      werk je toe naar steeds meer zelfstandigheid.
+      Een eigen veilige plek in een kleine woongroep, met begeleiding dag en
+      nacht dichtbij. Voor jongvolwassenen van 18 tot en met 27 jaar die extra
+      ondersteuning nodig hebben om zelfstandig te leren wonen.
     </p>
 
     <a href="/woonvormen/beschermd-wonen">Ontdek hoe beschermd wonen eruitziet</a>
@@ -58,10 +60,9 @@
     <Foto naam="woonkamer-bank" sizes="(min-width: 64rem) 26rem, 90vw" />
     <h3>Beschermd thuis</h3>
     <p>
-      Je hebt je eigen woonruimte en regelt al veel zelf. Je begeleider is
-      dichtbij voor de momenten waarop je ondersteuning nodig hebt, bijvoorbeeld
-      bij praktische zaken, het vasthouden van je ritme of een volgende stap
-      naar zelfstandigheid.
+      Een eigen kamer op een van onze locaties, of begeleiding in je eigen huis.
+      Voor jongvolwassenen die steeds zelfstandiger worden en nog ondersteuning
+      nodig hebben, met 24/7 bereikbaarheid voor hulp.
     </p>
 
     <a href="/woonvormen/beschermd-thuis">Ontdek wat beschermd thuis kan bieden</a>
@@ -70,14 +71,37 @@
     <Foto naam="agenda-notitieboek" sizes="(min-width: 64rem) 26rem, 90vw" />
     <h3>Ambulante begeleiding</h3>
     <p>
-      Je woont zelfstandig en krijgt begeleiding bij jou thuis of in je eigen
-      omgeving. Samen werk je aan onderwerpen waarop je vastloopt, zoals
-      administratie, afspraken, financiën of structuur in je week.
+      Je woont zelfstandig en krijgt op geplande momenten begeleiding bij jou
+      thuis. Samen werk je aan overzicht, structuur en zelfstandigheid.
     </p>
 
     <a href="/woonvormen/ambulante-begeleiding">Lees hoe ambulante begeleiding werkt</a>
   </section>
 </section>
+
+<section>
+  <h2>Over WWAP</h2>
+
+  <Foto naam="samen-in-het-veld" />
+
+  <div>
+    <p>
+      WWAP is ontstaan uit een persoonlijke overtuiging van oprichter Remco
+      Verschuur. Na jaren in de zorg wilde hij minder vanuit systemen werken en
+      meer kijken naar de mens die tegenover je zit. Wat heeft iemand écht nodig
+      om verder te komen? Die vraag staat nog altijd centraal, nu gedragen door
+      een heel team.
+    </p>
+
+    <a href="/over-ons">Lees het verhaal van Remco</a>
+  </div>
+</section>
+
+<!--
+  "Onze woonvestigingen" staat tijdelijk niet op de homepage: wat ermee gebeurt
+  volgt nog (klant). Niet verwijderen. Let op: /woonvestigingen stuurt nu door
+  naar /aanmelden.
+
 <section>
   <h2>Onze woonvestigingen</h2>
   <p>
@@ -88,6 +112,8 @@
 
   <a href="/woonvestigingen">Bekijk waar je bij WWAP kunt wonen</a>
 </section>
+-->
+
 <section>
   <h2>Kennismaken met WWAP</h2>
 
@@ -110,9 +136,11 @@
     gap: 2rem;
   }
 
+  /* Rijen: foto, kop, tekst (rekt op), link, lege rij. Zo staan de links
+     bij kaarten met verschillende tekstlengtes op dezelfde hoogte. */
   section:has(> section + section) > section {
     grid-template-columns: 1.5rem 1fr 1.5rem;
-    align-content: start;
+    grid-template-rows: auto auto 1fr auto 0;
     overflow: hidden;
     background-color: var(--color-bg-subtle);
     border-radius: 0.75rem;
@@ -130,6 +158,7 @@
 
   section:has(> section + section) > section > :global(picture) {
     grid-column: 1 / -1;
+    border-radius: 0; /* kaart rondt zelf af (ook bij de parallax-afsnijding) */
   }
 
   section:has(> section + section) > section > :global(picture img) {
@@ -145,26 +174,26 @@
       grid-column: 1 / -1;
     }
 
-    /* Over ons: foto links, tekst rechts */
-    main > section:has(> :global(picture)):has(> section) {
+    /* Over WWAP: foto links, tekst rechts */
+    main > section:not(:first-child):has(> :global(picture)):has(> div) {
       grid-template-columns: 1fr 1fr;
       column-gap: 4rem;
       row-gap: 1.5rem;
     }
 
-    main > section:has(> :global(picture)):has(> section) > :global(picture) {
+    main > section:not(:first-child):has(> :global(picture)):has(> div) > :global(picture) {
       grid-column: 1;
       grid-row: 1 / span 2;
       align-self: center;
     }
 
-    main > section:has(> :global(picture)):has(> section) > h2 {
+    main > section:not(:first-child):has(> :global(picture)):has(> div) > h2 {
       grid-column: 2;
       grid-row: 1;
       align-self: end;
     }
 
-    main > section:has(> :global(picture)):has(> section) > section {
+    main > section:not(:first-child):has(> :global(picture)):has(> div) > div {
       grid-column: 2;
       grid-row: 2;
     }

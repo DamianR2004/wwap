@@ -1,95 +1,134 @@
 <script>
   import Foto from '$lib/components/atoms/Foto.svelte';
+  import Meta from '$lib/components/atoms/Meta.svelte';
+  import Uitgelicht from '$lib/components/atoms/Uitgelicht.svelte';
+  import AanmeldBlok from '$lib/components/organims/AanmeldBlok.svelte';
 </script>
+
+<Meta
+  titel="Beschermd wonen"
+  beschrijving="Beschermd wonen bij WWAP: een eigen kamer in een kleine woongroep, met begeleiding op maat voor jongvolwassenen van 18 tot en met 27 jaar."
+/>
 
 <main id="inhoud">
 <section>
-  <h1>Beschermd wonen</h1>
+  <hgroup>
+    <h1>Beschermd wonen</h1>
+    <p>Een eigen plek, met ondersteuning die bij jou past.</p>
+  </hgroup>
 
-  <p>
-    Kun je nog niet zelfstandig wonen en heb je behoefte aan een plek met rust,
-    duidelijkheid en begeleiding dichtbij? Bij beschermd wonen woon je samen met
-    andere jongeren op een kleinschalige locatie. Er is dag en nacht iemand in
-    de buurt om je te ondersteunen.
-  </p>
+  <div>
+    <p>
+      Soms heb je extra ondersteuning nodig om zelfstandig te wonen en je weg te
+      vinden in het dagelijks leven. Wij bieden beschermd wonen aan
+      jongvolwassenen van 18 tot en met 27 jaar.
+    </p>
+
+    <p>
+      Je hebt een eigen kamer en woont samen met maximaal vijf andere bewoners in
+      een groepsvorm. Zo heb je je eigen plek en kun je tegelijkertijd
+      samenleven, elkaar ontmoeten en van elkaar leren.
+    </p>
+
+    <p>
+      WWAP biedt begeleiding aan jongvolwassenen met meervoudige problemen of
+      complexe problematiek. Samen werken we aan jouw ontwikkeling,
+      zelfstandigheid en toekomst.
+    </p>
+  </div>
 
   <Foto naam="kamer-met-fauteuil" voorrang />
 </section>
 
-<section>
-  <h2>Voor wie</h2>
-
-  <p>
-    Beschermd wonen is bedoeld voor jongeren vanaf 18 jaar die intensieve
-    begeleiding nodig hebben bij het dagelijks leven. Bijvoorbeeld bij het
-    opbouwen van een dagritme, het nakomen van afspraken, het verzorgen van een
-    woonruimte of het omgaan met spanning.
-  </p>
-</section>
-
-<section>
+<section data-teken>
   <h2>Hoe wij werken</h2>
 
   <p>
-    Je krijgt begeleiding van een vast team. Zo leer je de begeleiders kennen en
-    hoeven afspraken niet steeds opnieuw te worden gemaakt. Samen bespreken we
-    waar je aan wilt werken en welke ondersteuning daarbij past.
+    Bij WWAP staat persoonlijke begeleiding centraal. Iedereen is anders en heeft
+    eigen wensen, mogelijkheden en uitdagingen. Daarom bieden we begeleiding op
+    maat, passend bij jouw situatie en hulpvragen.
   </p>
 
   <p>
-    We bieden duidelijkheid en houvast, maar vinden het ook belangrijk dat je
-    zelf kunt oefenen. Wat je zelfstandig kunt, blijf je zoveel mogelijk zelf
-    doen. Waarbij je hulp nodig hebt, staan we naast je.
+    We stimuleren je om zelf keuzes te maken, verantwoordelijkheid te nemen en
+    vaardigheden te ontwikkelen. Je leert steeds meer zelfstandig te doen,
+    oplossingen te bedenken en je hulpvraag op een passende manier te stellen.
   </p>
 
   <p>
-    Gaat het een tijdje minder goed of lukt iets niet zoals afgesproken? Dan
-    kijken we samen wat er is gebeurd en wat je nodig hebt om de volgende stap
-    te zetten. Ontwikkeling hoeft bij ons niet in één rechte lijn te verlopen.
+    Ook besteden we aandacht aan samenleven, sociale contacten en meedoen in de
+    maatschappij.
   </p>
 </section>
 
-<section>
-  <h2>Wat je kunt verwachten</h2>
+<section data-teken>
+  <h2>Wat kun je verwachten?</h2>
 
   <p>
-    De begeleiding richt zich op jouw dagelijks leven. Je leert bijvoorbeeld om
-    een dagritme vast te houden, je woonruimte te verzorgen en afspraken na te
-    komen. Ook kijken we samen naar contact met anderen, omgaan met spanning en
-    de keuzes die je wilt maken voor je toekomst.
+    Je krijgt ondersteuning op verschillende leefgebieden, afgestemd op jouw
+    persoonlijke behoeften en doelen. Denk hierbij aan:
   </p>
 
+  <ul>
+    <li>
+      <span>
+        <strong>Financiën:</strong> omgaan met geld en overzicht houden over
+        inkomsten en uitgaven.
+      </span>
+    </li>
+    <li>
+      <span>
+        <strong>ADL (Algemene Dagelijkse Levensverrichtingen) en zelfzorg:</strong>
+        persoonlijke verzorging en het onderhouden van je leefomgeving.
+      </span>
+    </li>
+    <li>
+      <span>
+        <strong>Daginvulling:</strong> werken aan een passende invulling, zoals
+        school, werk of stage.
+      </span>
+    </li>
+    <li>
+      <span>
+        <strong>Plannen en organiseren:</strong> afspraken nakomen en structuur
+        aanbrengen in je dagelijks leven.
+      </span>
+    </li>
+    <li>
+      <span>
+        <strong>Sociale en emotionele ontwikkeling:</strong> omgaan met anderen,
+        gevoelens en moeilijke situaties.
+      </span>
+    </li>
+  </ul>
+
+  <Uitgelicht>
+    <strong>Maatwerk staat centraal.</strong> Samen kijken we welke ondersteuning
+    jij nodig hebt om stappen vooruit te zetten.
+  </Uitgelicht>
+</section>
+
+<section data-teken>
+  <h2>Samen werken aan jouw toekomst</h2>
+
   <p>
-    Je kunt bijvoorbeeld ondersteuning krijgen bij je dagstructuur,
-    administratie en huishouden, of bij het vinden van passende dagbesteding. We
-    stemmen de begeleiding af op wat jij nodig hebt en op het tempo dat bij jou
-    past.
+    Iedereen ontwikkelt zich in zijn eigen tempo. We sluiten aan bij waar jij
+    staat en stimuleren je om het beste uit jezelf te halen. Zo werk je stap voor
+    stap aan meer zelfstandigheid en regie over je eigen leven.
   </p>
 </section>
 
-<section>
-  <h2>Aanmelden</h2>
-
-  <p>
-    Aanmelden voor beschermd wonen verloopt altijd via de gemeente of een
-    verwijzer.
-  </p>
-
-  <div>
-    <a href="/contact">Neem contact op</a>
-    <a href="/woonvestigingen">Bekijk onze woonvestigingen</a>
-  </div>
-</section>
+<AanmeldBlok woonvorm="beschermd wonen" />
 </main>
 
 <style>
-  /* Lijn tussen de secties (vanaf 'Hoe wij werken'), met lucht tot de kop eronder */
-  main > section:nth-child(n + 3) {
-    border-top: 1px solid var(--color-border);
-  }
-
-  main > section:nth-child(n + 3)::before {
+  /* Lijn tussen de secties na de intro, met lucht tot de kop eronder */
+  main > section:nth-child(n + 2)::before {
     content: '';
+    justify-self: stretch;
     height: 1.5rem;
+    /* Lijn bovenaan die zich bij scrollen van links naar rechts tekent (--teken) */
+    background: linear-gradient(var(--color-border), var(--color-border)) top left /
+      calc(var(--teken, 1) * 100%) 1px no-repeat;
   }
 </style>

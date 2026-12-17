@@ -1,15 +1,17 @@
 <script>
   import { PortableText } from '@portabletext/svelte';
   import WerkenBij from '$lib/components/organims/WerkenBij.svelte';
+  import Meta from '$lib/components/atoms/Meta.svelte';
 
   let { data } = $props();
 
   const v = $derived(data.vacature);
 </script>
 
-<svelte:head>
-  <title>{v.title} | Vacatures | WWAP</title>
-</svelte:head>
+<Meta
+  titel="{v.title} | Vacatures"
+  beschrijving="Vacature bij WWAP: {v.title}{v.location ? ` in ${v.location}` : ''}. Begeleid jongvolwassenen naar zelfstandigheid in een betrokken team."
+/>
 
 <main id="inhoud">
 <section>

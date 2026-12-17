@@ -1,5 +1,6 @@
 <script>
   import Foto from '$lib/components/atoms/Foto.svelte';
+  import Meta from '$lib/components/atoms/Meta.svelte';
 
   let { data } = $props();
 
@@ -7,13 +8,21 @@
     [v.hours, v.location, v.isInternship && 'Stage'].filter(Boolean).join(' · ');
 </script>
 
-<svelte:head>
-  <title>Vacatures | WWAP</title>
-</svelte:head>
+<Meta
+  titel="Vacatures"
+  beschrijving="Werken bij WWAP? Begeleid jongvolwassenen vanaf 18 jaar naar zelfstandigheid, in een betrokken team met korte lijnen. Bekijk onze vacatures."
+/>
 
 <main id="inhoud">
 <section>
   <h1>Vacatures</h1>
+
+  <!-- CONCEPT: introtekst nog laten checken door WWAP -->
+  <p>
+    Wil je jongvolwassenen helpen om stap voor stap hun eigen toekomst vorm te
+    geven? Bekijk hieronder onze openstaande vacatures, of stuur ons een open
+    sollicitatie.
+  </p>
 
   <Foto naam="team-aan-tafel" voorrang />
 </section>

@@ -1,3 +1,12 @@
+<script>
+  import Meta from '$lib/components/atoms/Meta.svelte';
+</script>
+
+<Meta
+  titel="Privacy"
+  beschrijving="Lees hoe WWAP B.V. zorgvuldig omgaat met je persoonsgegevens volgens de AVG: welke gegevens we verwerken, waarom en hoe lang we ze bewaren."
+/>
+
 <main id="inhoud">
 <section>
   <h1>Privacy</h1>

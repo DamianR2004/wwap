@@ -11,11 +11,12 @@
         { href: '/woonvormen/ambulante-begeleiding', label: 'Ambulante begeleiding' }
       ]
     },
-    { href: '/woonvestigingen', label: 'Woonvestigingen' },
+    { href: '/aanmelden', label: 'Aanmelden' },
     {
       label: 'Over ons',
       children: [
         { href: '/over-ons', label: 'Over WWAP' },
+        { href: '/missie-en-visie', label: 'Missie en visie' },
         { href: '/team', label: 'Ons team' },
         { href: '/kwaliteit', label: 'Kwaliteit' },
         { href: '/partners', label: 'Partners' }
@@ -275,6 +276,24 @@
     color: #ffffff;
     background-color: var(--color-petrol);
     text-decoration: none;
+  }
+
+  /* Microinteractie, zoals de aanmeldknoppen: iets omhoog bij hover, ingedrukt bij klikken */
+  a[href='/contact'] {
+    transition:
+      transform 200ms ease-out,
+      box-shadow 200ms ease-out,
+      background-color 200ms ease-out;
+  }
+
+  a[href='/contact']:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0.5rem 1.25rem rgb(0 59 73 / 0.2);
+  }
+
+  a[href='/contact']:active {
+    transform: translateY(0) scale(0.97);
+    box-shadow: 0 0.125rem 0.375rem rgb(0 59 73 / 0.2);
   }
 
   /* Laptop/desktop: horizontaal menu met dropdowns */

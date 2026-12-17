@@ -1,3 +1,12 @@
+<script>
+  import Meta from '$lib/components/atoms/Meta.svelte';
+</script>
+
+<Meta
+  titel="Klachten"
+  beschrijving="Niet tevreden over de begeleiding van WWAP? Lees hoe je een klacht bespreekt of indient, en waar je terecht kunt bij de vertrouwenspersoon."
+/>
+
 <main id="inhoud">
 <section>
   <h1>Klachten</h1>
@@ -10,7 +19,8 @@
 </section>
 
 <section>
-  <h2>In drie stappen</h2>
+  <h2>In vier stappen</h2>
+  <!-- TODO: kop is "In vier stappen" (wens klant), maar de lijst heeft drie stappen. Vierde stap navragen bij WWAP. -->
   <ol>
     <li>
       <p>

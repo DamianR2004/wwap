@@ -6,7 +6,8 @@
       <ul>
         <li><a href="/">Home</a></li>
         <li><a href="/over-ons">Over ons</a></li>
-        <li><a href="/woonvestigingen">Woonvestigingen</a></li>
+        <li><a href="/aanmelden">Aanmelden</a></li>
+        <li><a href="/missie-en-visie">Missie en visie</a></li>
       </ul>
     </section>
 

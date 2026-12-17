@@ -1,6 +1,14 @@
 <script>
   import Foto from '$lib/components/atoms/Foto.svelte';
+  import Meta from '$lib/components/atoms/Meta.svelte';
+
+  const adres = 'Klaphekweg 32a, 6713 HN Ede';
 </script>
+
+<Meta
+  titel="Contact"
+  beschrijving="Neem contact op met WWAP in Ede: bel 06 26778209, mail info@wwap.nl of stuur een bericht. Ons kantoor is op werkdagen bereikbaar van 08.30 tot 17.00 uur."
+/>
 
 <main id="inhoud">
 <section>
@@ -52,11 +60,39 @@
       <time datetime="08:30">08.30</time> tot <time datetime="17:00">17.00</time> uur.
     </p>
 </section>
+
+<!--
+  Route: links naar een routeplanner in plaats van een ingesloten kaart,
+  zodat er zonder klik geen kaartdienst (en geen tracking) wordt geladen.
+-->
+<section>
+  <h2>Route</h2>
+
+  <p>Ons kantoor vind je aan de {adres}.</p>
+
+  <ul>
+    <li>
+      <a
+        href="https://www.google.com/maps/dir/?api=1&destination={encodeURIComponent(adres)}"
+        target="_blank"
+        rel="noopener noreferrer">Plan je route met Google Maps<span class="visually-hidden"> (opent een nieuw tabblad)</span></a
+      >
+    </li>
+    <li>
+      <a
+        href="https://www.openstreetmap.org/search?query={encodeURIComponent(adres)}"
+        target="_blank"
+        rel="noopener noreferrer">Bekijk de locatie op OpenStreetMap<span class="visually-hidden"> (opent een nieuw tabblad)</span></a
+      >
+    </li>
+  </ul>
+</section>
+
 </main>
 
 <style>
   /* Gegevens en openingstijden als kaarten */
-  main > section + section {
+  main > section:is(:nth-child(2), :nth-child(3)) {
     grid-template-columns: 2rem 1fr 2rem;
     align-content: start;
     background-color: var(--color-bg-subtle);
@@ -64,14 +100,14 @@
   }
 
   /* Lege rijen boven en onder: binnenruimte zonder padding */
-  main > section + section::before,
-  main > section + section::after {
+  main > section:is(:nth-child(2), :nth-child(3))::before,
+  main > section:is(:nth-child(2), :nth-child(3))::after {
     content: '';
   }
 
-  main > section + section > *,
-  main > section + section::before,
-  main > section + section::after {
+  main > section:is(:nth-child(2), :nth-child(3)) > *,
+  main > section:is(:nth-child(2), :nth-child(3))::before,
+  main > section:is(:nth-child(2), :nth-child(3))::after {
     grid-column: 2;
   }
 
@@ -126,11 +162,11 @@
       grid-column: 2 / 5;
     }
 
-    main > section + section {
+    main > section:nth-child(2) {
       grid-column: 2;
     }
 
-    main > section + section + section {
+    main > section:nth-child(3) {
       grid-column: 4;
     }
   }
