@@ -1,6 +1,6 @@
 <script>
+  import Foto from '$lib/components/atoms/Foto.svelte';
   import Meta from '$lib/components/atoms/Meta.svelte';
-  import Placeholder from '$lib/components/atoms/Placeholder.svelte';
 
   /*
     Aanmelden gaat per e-mail (geen formulier). De knop opent het mailprogramma
@@ -33,8 +33,7 @@
   <section>
     <h2>Beschermd wonen</h2>
 
-    <!-- TODO: foto van de locatie (WWAP levert aan), liggend (3:2) -->
-    <Placeholder label="Foto locatie volgt" />
+    <Foto naam="kamer-met-fauteuil" sizes="(min-width: 64rem) 26rem, 90vw" />
 
     <p>
       Voor jongvolwassenen van 18 tot en met 27 jaar die extra ondersteuning
@@ -51,8 +50,7 @@
   <section>
     <h2>Beschermd thuis</h2>
 
-    <!-- TODO: foto van een van de locaties (WWAP levert aan), liggend (3:2) -->
-    <Placeholder label="Foto locatie volgt" />
+    <Foto naam="woonkamer-bank" sizes="(min-width: 64rem) 26rem, 90vw" />
 
     <p>
       Voor jongvolwassenen van 18 tot en met 27 jaar die steeds zelfstandiger
@@ -69,8 +67,7 @@
   <section>
     <h2>Ambulante begeleiding</h2>
 
-    <!-- TODO: foto van begeleiding in de thuissituatie (WWAP levert aan), liggend (3:2) -->
-    <Placeholder label="Foto begeleiding thuis volgt" />
+    <Foto naam="agenda-notitieboek" sizes="(min-width: 64rem) 26rem, 90vw" />
 
     <p>
       Voor jongvolwassenen die zelfstandig kunnen wonen en op bepaalde gebieden
@@ -135,7 +132,7 @@
   }
 
   section > section > *,
-  section > section > :global([aria-hidden='true']),
+  section > section > :global(picture),
   section > section::before,
   section > section::after {
     grid-column: 2;
