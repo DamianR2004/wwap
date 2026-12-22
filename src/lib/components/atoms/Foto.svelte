@@ -37,4 +37,38 @@
     width: 100%;
     border-radius: 0.5rem;
   }
+
+  /*
+    Subtiele parallax: de foto schuift een paar procent mee tijdens het scrollen.
+    Alleen CSS (scroll-driven animation). Browsers zonder ondersteuning en
+    'minder beweging' tonen de foto gewoon stil. De picture snijdt af (overflow: clip),
+    de foto is iets vergroot zodat er geen randen zichtbaar worden.
+  */
+  @supports (animation-timeline: view()) {
+    @media (prefers-reduced-motion: no-preference) {
+      picture {
+        display: block;
+        /* clip i.p.v. hidden: hidden maakt van picture een scroll-container,
+           waardoor view() niet meer de pagina-scroll volgt */
+        overflow: clip;
+        border-radius: 0.5rem;
+      }
+
+      img {
+        scale: 1.1;
+        animation: parallax linear both;
+        animation-timeline: view();
+      }
+    }
+  }
+
+  @keyframes parallax {
+    from {
+      translate: 0 -4%;
+    }
+
+    to {
+      translate: 0 4%;
+    }
+  }
 </style>

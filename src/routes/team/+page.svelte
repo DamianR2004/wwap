@@ -1,4 +1,6 @@
 <script>
+  import Meta from '$lib/components/atoms/Meta.svelte';
+
   let { data } = $props();
 
   // JavaScript alleen voor de +-knoppen: welk teamlid staat open
@@ -16,19 +18,32 @@
   const heeftMeer = (lid) => lid.email || lid.telefoon;
 </script>
 
-<svelte:head>
-  <title>Ons team | WWAP</title>
-</svelte:head>
+<Meta
+  titel="Ons team"
+  beschrijving="Maak kennis met het team van WWAP: een platte organisatie met korte lijnen, die jongeren écht wil leren kennen en samen werkt aan hun toekomst."
+/>
 
 <main id="inhoud">
 <section>
   <h1>Ons team</h1>
 
   <p>
-    Achter WWAP staat een team van mensen die jongeren echt willen leren kennen.
-    Begeleiders, coördinatoren en ondersteunende collega's dragen ieder vanuit
-    hun eigen rol bij aan een veilige woonomgeving, betrouwbare begeleiding en
-    nieuwe mogelijkheden voor de toekomst.
+    Achter WWAP staat een betrokken team dat jongeren écht wil leren kennen en
+    samen met hen wil werken aan hun toekomst. We zijn een platte organisatie met
+    korte lijnen, waarin iedereen vanuit zijn eigen rol en expertise bijdraagt aan
+    een veilige woonomgeving en betrouwbare begeleiding. WWAP geeft collega's veel
+    vertrouwen en eigen regie in hun werk. Er is volop ruimte voor eigen
+    initiatief, ideeën en de vrijheid om vanuit kennis en ervaring keuzes te
+    maken die passen bij wat jongeren nodig hebben.
+  </p>
+
+  <p>
+    We vinden het belangrijk om ook als team sterk te blijven. Daarom organiseren
+    we regelmatig activiteiten en momenten om elkaar te ontmoeten, samen te leren
+    en de onderlinge verbinding te versterken. Daarnaast blijven we ons als
+    organisatie ontwikkelen en investeren we in onze medewerkers. Met ruimte voor
+    persoonlijke groei, trainingen en ontwikkelmogelijkheden zorgen we ervoor dat
+    iedereen zijn kennis en kwaliteiten kan blijven uitbreiden.
   </p>
 </section>
 

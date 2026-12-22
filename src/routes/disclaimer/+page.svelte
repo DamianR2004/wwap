@@ -1,3 +1,12 @@
+<script>
+  import Meta from '$lib/components/atoms/Meta.svelte';
+</script>
+
+<Meta
+  titel="Disclaimer"
+  beschrijving="Disclaimer van de website van WWAP B.V.: over de juistheid van de informatie, aansprakelijkheid en links naar websites van derden."
+/>
+
 <main id="inhoud">
 <section>
   <h1>Disclaimer</h1>
