@@ -103,6 +103,18 @@
     gebruikmaken van onze klachtenregeling. Zie hiervoor de pagina
     <a href="/klachten">Klachten</a>.
   </p>
+
+  <picture>
+    <source type="image/avif" srcset="/images/keurmerk-iso-9001-hkz.avif" />
+    <img
+      src="/images/keurmerk-iso-9001-hkz.webp"
+      alt="Keurmerk ISO 9001 HKZ"
+      width="480"
+      height="403"
+      loading="lazy"
+      decoding="async"
+    />
+  </picture>
 </section>
 </main>
 
@@ -115,5 +127,10 @@
     /* Lijn bovenaan die zich bij scrollen van links naar rechts tekent (--teken) */
     background: linear-gradient(var(--color-border), var(--color-border)) top left /
       calc(var(--teken, 1) * 100%) 1px no-repeat;
+  }
+
+  /* Keurmerk onderaan: bestand is 480 px breed, dus scherp op retina */
+  picture > img {
+    width: 12rem;
   }
 </style>
